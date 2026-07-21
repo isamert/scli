@@ -2835,7 +2835,7 @@ class PartitionedContactsListWalker(urwid.SimpleListWalker):
         return None
 
     def set_modified_callback(self, callback):
-        # Abstract method, inherited from urwid.MonitoredList; has to be overriden in the concrete class.
+        # Abstract method, inherited from urwid.MonitoredList; has to be overridden in the concrete class.
         # See base class's docs: urwid.SimpleListWalker.set_modified_callback
         raise NotImplementedError(
                 'Use connect_signal(list_walker, "modified", ...) instead.'
